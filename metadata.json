@@ -1,0 +1,5 @@
+{
+  "name": "Virtual Try On, Angle, and Poses",
+  "description": "An AI-powered application that intelligently recomposes the camera angle of a person's photograph while preserving their face and outfit, generating a high-resolution, realistic image.",
+  "requestFramePermissions": []
+}
